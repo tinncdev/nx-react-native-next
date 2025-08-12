@@ -1,3 +1,5 @@
+import { NxReactNativeNextCore } from "@nx-react-native-next/core";
+
 export default function Index() {
   /*
    * Replace the elements below with your own.
@@ -14,6 +16,8 @@ export default function Index() {
               Welcome @nx-react-native-next/web 👋
             </h1>
           </div>
+
+          <NxReactNativeNextCore />
 
           <div id="hero" className="rounded">
             <div className="text-container">
