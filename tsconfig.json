@@ -11,6 +11,15 @@
     },
     {
       "path": "./apps/mobile"
+    },
+    {
+      "path": "./libs/ui"
+    },
+    {
+      "path": "./libs/ui-native"
+    },
+    {
+      "path": "./libs/ui-web"
     }
   ]
 }
