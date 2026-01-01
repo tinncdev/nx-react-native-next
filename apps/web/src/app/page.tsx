@@ -1,4 +1,5 @@
-import { NxReactNativeNextCore } from "@nx-react-native-next/core";
+import { Clock } from '@/components/Clock';
+import WrappedDOMClock from '@/components/WrappedDomClock';
 
 export default function Index() {
   /*
@@ -16,8 +17,16 @@ export default function Index() {
               Welcome @nx-react-native-next/web 👋
             </h1>
           </div>
+          
+          <div>
+            <p style={{ fontSize: 24 }}>Shared hook clock</p>
+            <Clock />
+          </div>
 
-          <NxReactNativeNextCore />
+          <div>
+            <p style={{ fontSize: 24 }}>Shared DOM component clock</p>
+            <WrappedDOMClock />
+          </div>
 
           <div id="hero" className="rounded">
             <div className="text-container">
@@ -50,7 +59,6 @@ export default function Index() {
               </svg>
             </div>
           </div>
-
           <div id="middle-content">
             <div id="learning-materials" className="rounded shadow">
               <h2>Learning materials</h2>
@@ -354,7 +362,6 @@ export default function Index() {
               </a>
             </div>
           </div>
-
           <div id="commands" className="rounded shadow">
             <h2>Next steps</h2>
             <p>Here are some things you can do with Nx:</p>
@@ -447,7 +454,6 @@ export default function Index() {
               </pre>
             </details>
           </div>
-
           <p id="love">
             Carefully crafted with
             <svg
